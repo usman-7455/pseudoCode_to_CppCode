@@ -1,0 +1,8 @@
+
+streamlit
+transformers
+torch
+peft
+accelerate
+tokenizers
+sentencepiece
